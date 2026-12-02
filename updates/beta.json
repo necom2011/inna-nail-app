@@ -1,14 +1,14 @@
 {
   "channel": "beta",
-  "version": "3.7.35",
-  "versionCode": 102,
-  "apkUrl": "https://github.com/necom2011/inna-nail-app/releases/download/v3.7.35/INNA-NAIL-MASTER.apk",
+  "version": "3.7.36",
+  "versionCode": 103,
+  "apkUrl": "https://github.com/necom2011/inna-nail-app/releases/download/v3.7.36/INNA-NAIL-MASTER.apk",
   "notes": {
-    "he": "רשימת \"הגיע הזמן לחזור\" עברה ממסך הבית ללשונית נפרדת בתוך לקוחות. כפתור 🔁 צף עם מספר הלקוחות פותח אותה בלחיצה אחת.",
-    "ru": "Список «Пора вернуться» перенесён с главного экрана во вкладку внутри «Клиенты». Плавающая кнопка 🔁 с числом клиентов открывает его одним нажатием.",
-    "en": "The 'Time to come back' list moved from the home screen to its own sub-tab inside Clients. A floating 🔁 button with the number of clients opens it in one tap."
+    "he": "קטגוריות לקוחות: ותיקה (10+ טיפולים), חדשה (1–9), מזדמנת (עוד לא הגיעה) – מחושב אוטומטית ונראה רק לך. ⭐ הפך ל-👑 VIP (כל הכוכבים הועברו). סינון חדש ברשימת הלקוחות, וביטול כל התורים העתידיים של לקוחה חדשה/מזדמנת בלחיצה אחת עם אישור.",
+    "ru": "Категории клиентов: давняя (10+ процедур), новая (1–9), «ждём впервые» (ещё не была) – считается автоматически и видна только вам. ⭐ стала 👑 VIP (все звёздочки перенесены). Новый фильтр в списке клиентов и отмена всех будущих записей новой клиентки одним нажатием с подтверждением.",
+    "en": "Client categories: veteran (10+ treatments), new (1–9), casual (not come yet) – calculated automatically and visible only to you. ⭐ is now 👑 VIP (all stars moved). New client-list filter, and cancel all upcoming appointments of a new/casual client in one tap with a confirmation."
   },
-  "sha256": "fd8d6f4f340aa5f69c5a4c450a086122ad63ae1a639d4f20e9523074da9be16a",
-  "date": "2026-12-01",
+  "sha256": "39c483af675a0b49172aba54e6e1625fe95a2cc56c2e5fdf0cc16f0497276a66",
+  "date": "2026-12-02",
   "copyright": "© 2026 Stanislav Ivanov. All rights reserved. inna-nail-app"
 }
