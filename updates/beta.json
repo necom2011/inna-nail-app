@@ -1,14 +1,14 @@
 {
   "channel": "beta",
-  "version": "3.7.40",
-  "versionCode": 107,
-  "apkUrl": "https://github.com/necom2011/inna-nail-app/releases/download/v3.7.40/INNA-NAIL-MASTER.apk",
+  "version": "3.7.41",
+  "versionCode": 108,
+  "apkUrl": "https://github.com/necom2011/inna-nail-app/releases/download/v3.7.41/INNA-NAIL-MASTER.apk",
   "notes": {
-    "he": "בטא 3.7.40: ערכות עיצוב בהגדרות (שישה עיצובים לבחירה, בלי לשנות את המראה הנוכחי עד שבוחרים).",
-    "ru": "Бета 3.7.40: темы оформления в настройках (шесть тем на выбор; текущий вид не меняется, пока вы не выберете тему).",
-    "en": "Beta 3.7.40: design themes in Settings (six themes to choose from; the current look stays until you pick one)."
+    "he": "בטא 3.7.41: תיקון ניגודיות לכפתורים בהירים, מסך «היום שלי», סיכום בוקר ב-06:00, ויום הולדת בכרטיס הלקוח (כולל עדכון «יום הולדת ללקוח»).",
+    "ru": "Бета 3.7.41: исправлена контрастность светлых кнопок, экран «Мой день», утренняя сводка в 06:00 и день рождения в карточке клиента (в том числе запись «День рождения клиента»).",
+    "en": "Beta 3.7.41: contrast fix for pale chips, a “My day” timeline, a 06:00 morning summary, and client birthdays on the client card (including a “Client birthday” updates-log entry)."
   },
-  "sha256": "8083ef2bb3847e28ffac6785a934ee403beebf62a5d124d5d79749a1846259d7",
+  "sha256": "abbdb1e1b5c4a12ee1c9b90d7f6d5312867bd411692452575f8bc58a726d3931",
   "date": "2026-12-02",
   "copyright": "© 2026 Stanislav Ivanov. All rights reserved. inna-nail-app"
 }
