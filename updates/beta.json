@@ -3,11 +3,11 @@
   "versionCode": 112,
   "apkUrl": "https://github.com/necom2011/inna-nail-app/releases/download/v3.7.45/INNA-NAIL-MASTER.apk",
   "notes": {
-    "he": "ברכת יום הולדת לאינה ב־27 בינואר בכל שנה: מסך פתיחה חגיגי (פעם בכל פתיחת האפליקציה באותו יום) ורקע עדין של בלונים וזיקוקים שלא מפריע לעבודה. כולל גם את תיקון בחירת יום הולדת של הלקוח/ה מ־3.7.44.",
-    "ru": "Поздравление Инны 27 января каждого года: праздничный экран при открытии приложения (один раз за запуск в этот день) и лёгкий фон из шариков и фейерверков, который не мешает работе. Также включает исправление выбора дня рождения клиента из 3.7.44.",
-    "en": "A birthday greeting for Inna on 27 January every year: a festive splash (once per app open that day) and a subtle balloons-and-fireworks background that does not get in the way of work. Also includes the 3.7.44 client-birthday picker fix."
+    "he": "ברכת יום הולדת לאינה ב־27 בינואר בכל שנה — תמיד ברוסית: «С днём рождения, Инна!», עם עוגה, שמפניה, קונפטי ודגלים. מסך פתיחה חגיגי (פעם בכל פתיחה באותו יום) ורקע עדין שלא מפריע לעבודה. כולל גם את תיקון בחירת יום ההולדת של הלקוח/ה מ־3.7.44.",
+    "ru": "Поздравление Инны 27 января каждого года — всегда по-русски: «С днём рождения, Инна!», с тортом, шампанским, конфетти и гирляндой. Праздничный экран при открытии (один раз за запуск в этот день) и лёгкий фон, который не мешает работе. Также включает исправление выбора дня рождения клиента из 3.7.44.",
+    "en": "A birthday greeting for Inna on 27 January every year — always in Russian: “С днём рождения, Инна!”, with cake, champagne, confetti and a garland. Festive splash (once per app open that day) and a subtle background that does not get in the way of work. Also includes the 3.7.44 client-birthday picker fix."
   },
-  "sha256": "7610ce98e69c8518a0b22fb104f91189eb1a36ce46da2d515ce2fd4aacc54c6f",
+  "sha256": "da5d6407eac0420b38130be29a8b80e58c4bd54ea329b5e9b9f067f6e0c9ed02",
   "date": "2026-12-02",
   "copyright": "© 2026 Stanislav Ivanov. All rights reserved. inna-nail-app",
   "channel": "beta"
