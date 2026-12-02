@@ -1,14 +1,14 @@
 {
   "channel": "stable",
-  "version": "3.7.37",
-  "versionCode": 104,
-  "apkUrl": "https://github.com/necom2011/inna-nail-app/releases/download/v3.7.37/INNA-NAIL-MASTER.apk",
+  "version": "3.7.38",
+  "versionCode": 105,
+  "apkUrl": "https://github.com/necom2011/inna-nail-app/releases/download/v3.7.38/INNA-NAIL-MASTER.apk",
   "notes": {
-    "he": "שיפור אבטחה: הכנה למעבר של האפליקציה לחתימה דיגיטלית קבועה ורשמית. אין שינוי בשימוש, וכל המידע נשמר. אחרי העדכון הזה יגיע עוד עדכון קצר אחד.",
-    "ru": "Улучшение безопасности: подготовка к переходу приложения на постоянную официальную цифровую подпись. В работе ничего не меняется, все данные сохраняются. После этого обновления придёт ещё одно короткое.",
-    "en": "Security improvement: preparing the app for a permanent official digital signature. Nothing changes in use and all data is kept. One more short update will follow."
+    "he": "האפליקציה עברה לחתימה דיגיטלית קבועה ורשמית. אין שינוי בשימוש, וכל המידע נשמר. ייתכן שאנדרואיד ישאל פעם אחת אם להתקין – אפשר לאשר.",
+    "ru": "Приложение перешло на постоянную официальную цифровую подпись. В работе ничего не меняется, все данные сохраняются. Android может один раз спросить об установке – можно подтвердить.",
+    "en": "The app now uses a permanent official digital signature. Nothing changes in use and all data is kept. Android may ask once whether to install – you can confirm."
   },
-  "sha256": "e58516a2ca6b504dec3858d04e6b0dad4cd3adc2da8c2277071df0dfd7a358bc",
+  "sha256": "61ce941e96fe94d982b1028ffb9836a2e2218a8fc2b62980ed9748f4395995b9",
   "date": "2026-12-02",
   "copyright": "© 2026 Stanislav Ivanov. All rights reserved. inna-nail-app"
 }
