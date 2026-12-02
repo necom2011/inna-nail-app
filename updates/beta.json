@@ -1,14 +1,14 @@
 {
   "channel": "beta",
-  "version": "3.7.41",
-  "versionCode": 108,
-  "apkUrl": "https://github.com/necom2011/inna-nail-app/releases/download/v3.7.41/INNA-NAIL-MASTER.apk",
+  "version": "3.7.42",
+  "versionCode": 109,
+  "apkUrl": "https://github.com/necom2011/inna-nail-app/releases/download/v3.7.42/INNA-NAIL-MASTER.apk",
   "notes": {
-    "he": "בטא 3.7.41: תיקון ניגודיות לכפתורים בהירים, מסך «היום שלי», סיכום בוקר ב-06:00, ויום הולדת בכרטיס הלקוח (כולל עדכון «יום הולדת ללקוח»).",
-    "ru": "Бета 3.7.41: исправлена контрастность светлых кнопок, экран «Мой день», утренняя сводка в 06:00 и день рождения в карточке клиента (в том числе запись «День рождения клиента»).",
-    "en": "Beta 3.7.41: contrast fix for pale chips, a “My day” timeline, a 06:00 morning summary, and client birthdays on the client card (including a “Client birthday” updates-log entry)."
+    "he": "בטא 3.7.42: תצוגת גרסאות ברורה בהגדרות, טעינת תמונות מהלקוחות מראש, סיכום שבועי (ראשון–שבת, שעון ישראל), ומעקב אחרי כניסות לאפליקציית הלקוחות (ספירת התראות תופיע אחרי עדכון שרת).",
+    "ru": "Бета 3.7.42: понятные версии приложения и сервера в настройках, предварительная загрузка фото от клиенток, итоги недели (воскресенье–суббота, время Израиля) и учёт входов в приложение клиенток (счётчик уведомлений появится после обновления сервера).",
+    "en": "Beta 3.7.42: clearer app and server version lines in Settings, background preload of client photos, weekly stats (Sunday–Saturday, Israel time), and client-app sign-in uptake (notification counts will appear after a server update)."
   },
-  "sha256": "abbdb1e1b5c4a12ee1c9b90d7f6d5312867bd411692452575f8bc58a726d3931",
+  "sha256": "f3bede422cefb26b1c494f895a24891118f85ad0da69068ca3e3525b1e9c9312",
   "date": "2026-12-02",
   "copyright": "© 2026 Stanislav Ivanov. All rights reserved. inna-nail-app"
 }
