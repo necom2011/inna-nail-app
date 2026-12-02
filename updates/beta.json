@@ -1,14 +1,14 @@
 {
-  "channel": "beta",
-  "version": "3.7.42",
-  "versionCode": 109,
-  "apkUrl": "https://github.com/necom2011/inna-nail-app/releases/download/v3.7.42/INNA-NAIL-MASTER.apk",
+  "version": "3.7.43",
+  "versionCode": 110,
+  "apkUrl": "https://github.com/necom2011/inna-nail-app/releases/download/v3.7.43/INNA-NAIL-MASTER.apk",
   "notes": {
-    "he": "בטא 3.7.42: תצוגת גרסאות ברורה בהגדרות, טעינת תמונות מהלקוחות מראש, סיכום שבועי (ראשון–שבת, שעון ישראל), ומעקב אחרי כניסות לאפליקציית הלקוחות (ספירת התראות תופיע אחרי עדכון שרת).",
-    "ru": "Бета 3.7.42: понятные версии приложения и сервера в настройках, предварительная загрузка фото от клиенток, итоги недели (воскресенье–суббота, время Израиля) и учёт входов в приложение клиенток (счётчик уведомлений появится после обновления сервера).",
-    "en": "Beta 3.7.42: clearer app and server version lines in Settings, background preload of client photos, weekly stats (Sunday–Saturday, Israel time), and client-app sign-in uptake (notification counts will appear after a server update)."
+    "he": "15 ערכות עיצוב (A–O) · ספירת התראות בדף ההגדרות · סיכום הבוקר בכרטיס אטום ועם סוג הטיפול ליד כל תור · כפתור «הגיע הזמן לחזור» הוסר ממסך הבית (נשאר בלשונית לקוחות)",
+    "ru": "15 тем оформления (A–O) · счётчик уведомлений в настройках · утренняя сводка на непрозрачной карточке, с типом процедуры у каждой записи · плавающая кнопка «пора вернуться» убрана с главного экрана (осталась во вкладке «Клиенты»)",
+    "en": "15 design themes (A–O) · push-notification count in Settings · morning summary on a solid opaque card, with the treatment next to each appointment · the floating “time to come back” button is removed from Home (it stays on the Clients tab)"
   },
-  "sha256": "f3bede422cefb26b1c494f895a24891118f85ad0da69068ca3e3525b1e9c9312",
+  "sha256": "1fc2016c19a04d532cb5bf13fd677878c2d9741e86d84742291a7240d51e612d",
   "date": "2026-12-02",
-  "copyright": "© 2026 Stanislav Ivanov. All rights reserved. inna-nail-app"
+  "copyright": "© 2026 Stanislav Ivanov. All rights reserved. inna-nail-app",
+  "channel": "beta"
 }
