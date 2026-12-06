@@ -1,14 +1,14 @@
 {
   "channel": "stable",
-  "version": "3.7.46",
-  "versionCode": 113,
-  "apkUrl": "https://github.com/necom2011/inna-nail-app/releases/download/v3.7.46/INNA-NAIL-MASTER.apk",
+  "version": "3.7.47",
+  "versionCode": 114,
+  "apkUrl": "https://github.com/necom2011/inna-nail-app/releases/download/v3.7.47/INNA-NAIL-MASTER.apk",
   "notes": {
-    "he": "לחיצה על בקשה בכרטיס «בקשות מלקוחות» או בעדכונים פותחת את כרטיס הלקוח, עם טקסט ההערה וכפתורים «קבע תור» ו«הזז תור» במועד שביקשה. אחרי השמירה ההערה מסומנת כטופלה. כפתורי «קראתי», התקשרות ו-WhatsApp נשארים.",
-    "ru": "Нажатие на запрос клиента (в карточке заявок и в новостях) открывает карточку клиента, с текстом заметки и кнопками «Записать» и «Перенести» на запрошенное время. После сохранения заметка отмечается как обработанная. Кнопки «Прочитано», звонок и WhatsApp остаются.",
-    "en": "Tapping a client request (in the client-requests card or in Updates) opens that client's card, with the note text and Book / Move buttons prefilled to the requested time. After you save, the note is marked handled. Seen, Call and WhatsApp buttons stay."
+    "he": "כשפותחים בקשת לקוח/ה, מה שנרשם בבקשה מופיע בראש כרטיס הלקוח (הדבר הראשון שרואים). ב«קבע תור» ו«הזז תור» הטקסט מועתק להערת התור, למשל «בקשת הלקוחה (05.12 22:34): …». אם כבר יש הערה בתור, הבקשה מתווספת בסוף ולא נמחקת.",
+    "ru": "При открытии запроса клиента текст стоит в самом верху карточки. «Записать» и «Перенести» копируют его в заметку записи, например «Запрос клиентки (05.12 22:34): …». Если заметка уже есть, текст добавляется в конец, а не заменяется.",
+    "en": "When you open a client request, the client's text is at the top of the client card (the first thing you see). Book / Move also copies it into the appointment note, e.g. “The client's request (05.12 22:34): …”. If the appointment already has a note, the request is appended, not overwritten."
   },
-  "sha256": "dce8e267d00cea0754dbe670737489dedee0d0a93dd76a841bd5a180c5458034",
+  "sha256": "95c088055cdb0cc60fedbcfc68393dff932ad9e312c9cbcdf5b815e0da08a4a4",
   "date": "2026-12-06",
   "copyright": "© 2026 Stanislav Ivanov. All rights reserved. inna-nail-app"
 }
