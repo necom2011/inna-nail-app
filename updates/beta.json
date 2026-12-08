@@ -1,14 +1,14 @@
 {
   "channel": "beta",
-  "version": "3.7.47",
-  "versionCode": 114,
-  "apkUrl": "https://github.com/necom2011/inna-nail-app/releases/download/v3.7.47/INNA-NAIL-MASTER.apk",
+  "version": "3.7.48",
+  "versionCode": 115,
+  "apkUrl": "https://github.com/necom2011/inna-nail-app/releases/download/v3.7.48/INNA-NAIL-MASTER.apk",
   "notes": {
-    "he": "כשפותחים בקשת לקוח/ה, מה שנרשם בבקשה מופיע בראש כרטיס הלקוח (הדבר הראשון שרואים). ב«קבע תור» ו«הזז תור» הטקסט מועתק להערת התור, למשל «בקשת הלקוחה (05.12 22:34): …». אם כבר יש הערה בתור, הבקשה מתווספת בסוף ולא נמחקת.",
-    "ru": "При открытии запроса клиента текст стоит в самом верху карточки. «Записать» и «Перенести» копируют его в заметку записи, например «Запрос клиентки (05.12 22:34): …». Если заметка уже есть, текст добавляется в конец, а не заменяется.",
-    "en": "When you open a client request, the client's text is at the top of the client card (the first thing you see). Book / Move also copies it into the appointment note, e.g. “The client's request (05.12 22:34): …”. If the appointment already has a note, the request is appended, not overwritten."
+    "he": "בכל בקשה בכרטיס «בקשות מלקוחות» (וגם בתוך כרטיס הלקוח/ה כשפותחים בקשה) יש עכשיו כפתור «הבקשה טופלה». לוחצים עליו אחרי שסיימת לטפל בבקשה, והיא יוצאת מרשימת הממתינות. הבקשה לא נמחקת, ללקוח/ה לא נשלחת הודעה והתור לא משתנה. הכפתור עובד לכל סוגי הבקשות.",
+    "ru": "У каждого запроса в карточке «Запросы клиентов» (и в карточке клиента при открытии запроса) теперь есть кнопка «Запрос обработан». Нажмите её, когда закончили: запрос уходит из списка ожидающих, но не удаляется, клиент не получает сообщения, запись не меняется. Кнопка работает для всех типов запросов.",
+    "en": "Every request in the «Client requests» card (and in the client card when you open a request) now has a «Request handled» button. Tap it when you are done: the request leaves the pending list but is not deleted, the client gets no message and no appointment changes. It works for all request types."
   },
-  "sha256": "95c088055cdb0cc60fedbcfc68393dff932ad9e312c9cbcdf5b815e0da08a4a4",
-  "date": "2026-12-06",
+  "sha256": "f1b1ecb404d008219c725bb647d53e18692ae9f7c6fb9bfb37888ebe6cc0ad5f",
+  "date": "2026-12-08",
   "copyright": "© 2026 Stanislav Ivanov. All rights reserved. inna-nail-app"
 }
