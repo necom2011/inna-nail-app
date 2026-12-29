@@ -1,14 +1,14 @@
 {
   "channel": "beta",
-  "version": "3.7.49",
-  "versionCode": 116,
-  "apkUrl": "https://github.com/necom2011/inna-nail-app/releases/download/v3.7.49/INNA-NAIL-MASTER-3.7.49-beta.apk",
+  "version": "3.7.50",
+  "versionCode": 117,
+  "apkUrl": "https://github.com/necom2011/inna-nail-app/releases/download/v3.7.50/INNA-NAIL-MASTER-3.7.50-beta.apk",
   "notes": {
-    "he": "האיקס הכחול (הסתרה שקטה) הוסר מכל המסכים. במקומו \"❌ ביטול תור\" מבקש סיבת ביטול: הלקוחה לא הגיעה, בוטל על ידי הלקוחה, נרשם בטעות, או סיבה אחרת. התור המבוטל נשאר ביומן עם קו חוצה ועם הסיבה, והביטול נרשם ביומן השינויים. תורים שבוטלו מופיעים גם בדוח היסטוריית הטיפולים, מסומנים כמבוטלים. תורים שהוסתרו בעבר נשארים כמו שהם.",
-    "ru": "Синий крестик (тихое скрытие) убран со всех экранов. Вместо него «❌ Отменить запись» спрашивает причину отмены: клиентка не пришла, отменено клиенткой, записано по ошибке или другая причина. Отменённая запись остаётся в журнале зачёркнутой, с причиной, и отмена записывается в журнал изменений. Отменённые записи также попадают в экспорт истории процедур с пометкой «отменена». Ранее скрытые записи остаются как есть.",
-    "en": "The blue X (silent hide) is removed from every screen. Instead, \"❌ Cancel appointment\" asks for a cancellation reason: client did not arrive, cancelled by the client, booked by mistake, or another reason. The cancelled appointment stays in the diary struck through with the reason, and the cancellation is recorded in the change log. Cancelled appointments also appear in the treatment history export, marked as cancelled. Previously hidden appointments stay as they are."
+    "he": "ביטול תור עם אפשרות לסיבה: בביטול תור אחד או כמה תורים אפשר לבחור סיבה (הלקוחה לא הגיעה, בוטל על ידי הלקוחה, נרשם בטעות) או לכתוב סיבה אחרת. בחירת סיבה אינה חובה. התור המבוטל נשאר ביומן עם קו חוצה ועם הסיבה, אם נוספה, והביטול נרשם ביומן השינויים. תורים שבוטלו מופיעים גם בדוח היסטוריית הטיפולים, מסומנים כמבוטלים.",
+    "ru": "Отмена записи с возможностью указать причину: при отмене одной или нескольких записей можно выбрать причину (клиентка не пришла, отменено клиенткой, записано по ошибке) или написать другую. Указывать причину необязательно. Отменённая запись остаётся в журнале зачёркнутой, с причиной, если она указана, и отмена записывается в журнал изменений. Отменённые записи также попадают в экспорт истории процедур с пометкой «отменена».",
+    "en": "Cancel appointment with an optional reason: when cancelling one or several appointments, you can choose a reason (client did not arrive, cancelled by the client, booked by mistake) or type another reason. A reason is not required. The cancelled appointment stays in the diary struck through, with the reason if one was given, and the cancellation is recorded in the change log. Cancelled appointments also appear in the treatment history export, marked as cancelled."
   },
-  "sha256": "8ccfa3147b5245bde9cb33ca8217a26901795d6091439a050d9a5c8bd51df747",
+  "sha256": "c43c90b6fde42d95c8b0bd015f9f85debb831e8d71fd5510ed4cb8d4011ee555",
   "date": "2026-12-29",
   "copyright": "© 2026 Stanislav Ivanov. All rights reserved. inna-nail-app"
 }
