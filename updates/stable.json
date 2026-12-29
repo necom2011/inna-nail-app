@@ -1,14 +1,14 @@
 {
   "channel": "stable",
   "version": "4.0.0",
-  "versionCode": 119,
+  "versionCode": 120,
   "apkUrl": "https://github.com/necom2011/inna-nail-app/releases/download/v4.0.0/INNA-NAIL-MASTER.apk",
   "notes": {
-    "he": "גרסה 4.0.0 – מוכנות מלאה לרישום יומן התורים ברשות המסים: נוספו מספור יומן רץ וקבוע לכל תור (ניתן אוטומטית בשרת), הצגת מספר היומן בכרטיס התור, והפקת דוחות רשמיים להדפסה/PDF וייצוא CSV מתוך ההגדרות (יומן פגישות ודוח שינויים ביומן) עם כל כותרות החובה לפי נספח ה'. כמו כן: ביטול תור עם אפשרות לסיבה (רשות), זיהוי משתמש קריא ביומן השינויים, הגנה על גיליונות הנתונים וגיבוי רבעוני לשמירה של 7 שנים.",
-    "ru": "Версия 4.0.0 – полная готовность журнала записей к регистрации в Налоговом управлении: добавлена сквозная неизменяемая нумерация записей (назначается сервером), отображение номера журнала в карточке записи, а также формирование официальных отчётов для печати/PDF и экспорта в CSV из настроек («Журнал записей» и «Журнал изменений») со всеми обязательными заголовками. Также: отмена записи с необязательной причиной, читаемое имя пользователя в журнале изменений, защита листов данных и ежеквартальное резервное копирование на 7 лет.",
-    "en": "Version 4.0.0 – full readiness for Israel Tax Authority diary registration: added immutable server-assigned running diary numbers per appointment, diary number display in the appointment sheet, and printable/PDF/CSV official reports from Settings (Appointment Diary and Change Log Report) with all required statutory headers. Also includes optional cancellation reasons, readable user identity in the change log, spreadsheet protection with manual-edit logging, and 7-year quarterly backups."
+    "he": "גרסה 4.0.0 – תיקון הפקת דוחות היומן, שמירת PDF ו־CSV באנדרואיד ותיקון מספר העסק. עודכנו הודעת הפרטיות, תנאי השימוש ונוסח ההסכמה למידע בריאותי. נוספו דוחות יומן פגישות ודוח שינויים ביומן להדפסה ולייצוא, עם מספור יומן רץ וקבוע.",
+    "ru": "Версия 4.0.0 – исправлено создание отчётов, сохранение PDF и CSV на Android и номер бизнеса. Обновлены уведомление о конфиденциальности, условия использования и согласие на хранение медицинской информации. Отчёты журнала записей и журнала изменений доступны для печати и экспорта.",
+    "en": "Version 4.0.0 – fixed report generation, Android PDF and CSV export, and the business number. Updated the privacy notice, terms of use and health-information consent. Appointment diary and change log reports are available for printing and export."
   },
-  "sha256": "e94de7e96a07ee49cdf2c6c62dca01a727518fe507b5fb955d261bca9eb631ec",
+  "sha256": "b049caf87e46fbf70c20aabf07d4be8c08a86230140087c481e850dab0fb7616",
   "date": "2026-12-29",
   "copyright": "© 2026 Stanislav Ivanov. All rights reserved. inna-nail-app"
 }
