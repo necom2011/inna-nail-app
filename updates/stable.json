@@ -1,14 +1,14 @@
 {
   "channel": "stable",
   "version": "4.0.0",
-  "versionCode": 121,
+  "versionCode": 124,
   "apkUrl": "https://github.com/necom2011/inna-nail-app/releases/download/v4.0.0/INNA-NAIL-MASTER.apk",
   "notes": {
-    "he": "גרסה 4.0.0 – תוקנה בדיקת העדכונים: האפליקציה כבר לא מציגה עדכון שכבר מותקן. כולל תיקון הפקת דוחות היומן ומספר העסק, ועדכוני הפרטיות ותנאי השימוש.",
-    "ru": "Версия 4.0.0 – исправлена проверка обновлений: приложение больше не предлагает уже установленное обновление. Включает исправления отчётов и номера бизнеса, обновления уведомления о конфиденциальности и условий использования.",
-    "en": "Version 4.0.0 – fixed update checking: the app no longer offers an update that is already installed. Includes the report and business-number fixes, and the updated privacy notice and terms of use."
+    "he": "גרסה 4.0.0 (124) – איקס שחור לסימון פנימי בכרטיס הלקוחה. הסימון אינו מסתיר או מוחק נתונים ואינו מוצג ללקוחות. עודכן הנוסח לגבי רשות המסים ונוסף סעיף בנושא מסירת מידע בריאותי.",
+    "ru": "Версия 4.0.0 (124) – чёрный крестик для внутренней отметки в карточке клиента. Отметка не скрывает и не удаляет данные и не отображается клиентам. Обновлена информация о Налоговом управлении и добавлен раздел о предоставлении сведений о здоровье.",
+    "en": "Version 4.0.0 (124) – black X for an internal mark on the client card. The mark does not hide or delete data and is not shown to clients. Updated the Tax Authority wording and added a clause on disclosing health information."
   },
-  "sha256": "140ae6c8eae69ea2060bf77355738be1be0ddb51751d64337240e94909868767",
+  "sha256": "fecd8f1f8654b96e1c201f49e839b3628f2dd0fad350ae7301c2a0a10bd2edcd",
   "date": "2026-12-29",
   "copyright": "© 2026 Stanislav Ivanov. All rights reserved. inna-nail-app"
 }
