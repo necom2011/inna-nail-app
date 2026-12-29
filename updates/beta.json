@@ -1,14 +1,14 @@
 {
   "channel": "beta",
   "version": "4.0.0",
-  "versionCode": 124,
-  "apkUrl": "https://github.com/necom2011/inna-nail-app/releases/download/v4.0.0-beta.124/INNA-NAIL-MASTER-vc124-beta.apk",
+  "versionCode": 125,
+  "apkUrl": "https://github.com/necom2011/inna-nail-app/releases/download/v4.0.0-beta.125/INNA-NAIL-MASTER-vc125-beta.apk",
   "notes": {
-    "he": "גרסה 4.0.0 (124), בטא – איקס שחור לסימון פנימי בכרטיס הלקוחה. האיקס הכחול בתורים הוסר. הסימון אינו מסתיר או מוחק נתונים ואינו מוצג ללקוחות. עודכן הנוסח לגבי רשות המסים ונוסף סעיף בנושא מסירת מידע בריאותי.",
-    "ru": "Версия 4.0.0 (124), бета – чёрный крестик для внутренней отметки в карточке клиента. Синий крестик у записей удалён. Отметка не скрывает и не удаляет данные и не отображается клиентам. Обновлена информация о Налоговом управлении и добавлен раздел о предоставлении сведений о здоровье.",
-    "en": "Version 4.0.0 (124), beta – black X for an internal mark on the client card. The blue X on appointments was removed. The mark does not hide or delete data and is not shown to clients. Updated the Tax Authority wording and added a clause on disclosing health information."
+    "he": "גרסה 4.0.0 (125), בטא – כאשר לקוחה מסומנת באיקס שחור, מופיע איקס שחור קטן לצד שמה ברשימת התורים וביומן. הסימון פנימי בלבד.",
+    "ru": "Версия 4.0.0 (125), бета – если клиент отмечен чёрным крестиком, рядом с его именем отображается маленький чёрный крестик в списке записей и в календаре. Отметка только внутренняя.",
+    "en": "Version 4.0.0 (125), beta – when a client has the black X mark, a small black X appears beside the client's name in the appointments list and diary. The mark is internal only."
   },
-  "sha256": "060750b8e7b29770c8f527412b3c61fa1100aa990a17a215fae14ebecbb70a4b",
+  "sha256": "aae62945018b3491396d268619af0fa5d9387ec61337421604eb3cc3263a4eed",
   "date": "2026-12-29",
   "copyright": "© 2026 Stanislav Ivanov. All rights reserved. inna-nail-app"
 }
