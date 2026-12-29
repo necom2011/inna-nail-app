@@ -1,14 +1,14 @@
 {
   "channel": "beta",
   "version": "4.0.0",
-  "versionCode": 120,
+  "versionCode": 121,
   "apkUrl": "https://github.com/necom2011/inna-nail-app/releases/download/v4.0.0/INNA-NAIL-MASTER.apk",
   "notes": {
-    "he": "גרסה 4.0.0 – תיקון הפקת דוחות היומן, שמירת PDF ו־CSV באנדרואיד ותיקון מספר העסק. עודכנו הודעת הפרטיות, תנאי השימוש ונוסח ההסכמה למידע בריאותי. נוספו דוחות יומן פגישות ודוח שינויים ביומן להדפסה ולייצוא, עם מספור יומן רץ וקבוע.",
-    "ru": "Версия 4.0.0 – исправлено создание отчётов, сохранение PDF и CSV на Android и номер бизнеса. Обновлены уведомление о конфиденциальности, условия использования и согласие на хранение медицинской информации. Отчёты журнала записей и журнала изменений доступны для печати и экспорта.",
-    "en": "Version 4.0.0 – fixed report generation, Android PDF and CSV export, and the business number. Updated the privacy notice, terms of use and health-information consent. Appointment diary and change log reports are available for printing and export."
+    "he": "גרסה 4.0.0 – תוקנה בדיקת העדכונים: האפליקציה כבר לא מציגה עדכון שכבר מותקן. כולל תיקון הפקת דוחות היומן ומספר העסק, ועדכוני הפרטיות ותנאי השימוש.",
+    "ru": "Версия 4.0.0 – исправлена проверка обновлений: приложение больше не предлагает уже установленное обновление. Включает исправления отчётов и номера бизнеса, обновления уведомления о конфиденциальности и условий использования.",
+    "en": "Version 4.0.0 – fixed update checking: the app no longer offers an update that is already installed. Includes the report and business-number fixes, and the updated privacy notice and terms of use."
   },
-  "sha256": "b049caf87e46fbf70c20aabf07d4be8c08a86230140087c481e850dab0fb7616",
+  "sha256": "140ae6c8eae69ea2060bf77355738be1be0ddb51751d64337240e94909868767",
   "date": "2026-12-29",
   "copyright": "© 2026 Stanislav Ivanov. All rights reserved. inna-nail-app"
 }
