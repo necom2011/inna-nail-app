@@ -1,14 +1,14 @@
 {
   "channel": "stable",
-  "version": "3.7.48",
-  "versionCode": 115,
-  "apkUrl": "https://github.com/necom2011/inna-nail-app/releases/download/v3.7.48/INNA-NAIL-MASTER.apk",
+  "version": "3.7.50",
+  "versionCode": 117,
+  "apkUrl": "https://github.com/necom2011/inna-nail-app/releases/download/v3.7.50/INNA-NAIL-MASTER.apk",
   "notes": {
-    "he": "בכל בקשה בכרטיס «בקשות מלקוחות» (וגם בתוך כרטיס הלקוח/ה כשפותחים בקשה) יש עכשיו כפתור «הבקשה טופלה». לוחצים עליו אחרי שסיימת לטפל בבקשה, והיא יוצאת מרשימת הממתינות. הבקשה לא נמחקת, ללקוח/ה לא נשלחת הודעה והתור לא משתנה. הכפתור עובד לכל סוגי הבקשות.",
-    "ru": "У каждого запроса в карточке «Запросы клиентов» (и в карточке клиента при открытии запроса) теперь есть кнопка «Запрос обработан». Нажмите её, когда закончили: запрос уходит из списка ожидающих, но не удаляется, клиент не получает сообщения, запись не меняется. Кнопка работает для всех типов запросов.",
-    "en": "Every request in the «Client requests» card (and in the client card when you open a request) now has a «Request handled» button. Tap it when you are done: the request leaves the pending list but is not deleted, the client gets no message and no appointment changes. It works for all request types."
+    "he": "ביטול תור עם אפשרות לסיבה: בביטול תור אחד או כמה תורים אפשר לבחור סיבה (הלקוחה לא הגיעה, בוטל על ידי הלקוחה, נרשם בטעות) או לכתוב סיבה אחרת. בחירת סיבה אינה חובה. התור המבוטל נשאר ביומן עם קו חוצה ועם הסיבה, אם נוספה, והביטול נרשם ביומן השינויים. תורים שבוטלו מופיעים גם בדוח היסטוריית הטיפולים, מסומנים כמבוטלים.",
+    "ru": "Отмена записи с возможностью указать причину: при отмене одной или нескольких записей можно выбрать причину (клиентка не пришла, отменено клиенткой, записано по ошибке) или написать другую. Указывать причину необязательно. Отменённая запись остаётся в журнале зачёркнутой, с причиной, если она указана, и отмена записывается в журнал изменений. Отменённые записи также попадают в экспорт истории процедур с пометкой «отменена».",
+    "en": "Cancel appointment with an optional reason: when cancelling one or several appointments, you can choose a reason (client did not arrive, cancelled by the client, booked by mistake) or type another reason. A reason is not required. The cancelled appointment stays in the diary struck through, with the reason if one was given, and the cancellation is recorded in the change log. Cancelled appointments also appear in the treatment history export, marked as cancelled."
   },
-  "sha256": "f1b1ecb404d008219c725bb647d53e18692ae9f7c6fb9bfb37888ebe6cc0ad5f",
-  "date": "2026-12-08",
+  "sha256": "7d2e906a187418b67d74a64a8a79807ab7ca039400d97612d013477cd13b4eef",
+  "date": "2026-12-29",
   "copyright": "© 2026 Stanislav Ivanov. All rights reserved. inna-nail-app"
 }
