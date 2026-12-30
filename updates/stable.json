@@ -1,14 +1,14 @@
 {
   "channel": "stable",
-  "version": "4.0.0",
-  "versionCode": 125,
-  "apkUrl": "https://github.com/necom2011/inna-nail-app/releases/download/v4.0.0/INNA-NAIL-MASTER.apk",
+  "version": "4.0.1",
+  "versionCode": 126,
+  "apkUrl": "https://github.com/necom2011/inna-nail-app/releases/download/v4.0.1/INNA-NAIL-MASTER.apk",
   "notes": {
-    "he": "גרסה 4.0.0 (125) – כאשר לקוחה מסומנת באיקס שחור, מופיע איקס שחור קטן לצד שמה ברשימת התורים וביומן. הסימון פנימי בלבד.",
-    "ru": "Версия 4.0.0 (125) – если клиент отмечен чёрным крестиком, рядом с его именем отображается маленький чёрный крестик в списке записей и в календаре. Отметка только внутренняя.",
-    "en": "Version 4.0.0 (125) – when a client has the black X mark, a small black X appears beside the client's name in the appointments list and diary. The mark is internal only."
+    "he": "גרסה 4.0.1 (126) – תזכורת לרשום תורים חדשים ביומן הפיזי: מתג בטופס הוספת תור, כפתור סימון בפרטי התור, סימון ברשימה וביומן, באנר שקט ורשימת תורים שלא נרשמו.",
+    "ru": "Версия 4.0.1 (126) – напоминание записать новые записи в бумажный дневник: переключатель в форме новой записи, кнопка отметки в карточке записи, метка в списке и календаре, тихий баннер и список незаписанных записей.",
+    "en": "Version 4.0.1 (126) – reminder to copy new appointments into the paper diary: a toggle on the new-appointment form, a mark button in appointment details, a badge in the list and diary, a silent banner, and a list of appointments not yet written."
   },
-  "sha256": "41f4f36f605c1c28557ac88d6f45d656b3126a99427dc637d459f356943b3f73",
-  "date": "2026-12-29",
+  "sha256": "3bf1484dc8ef36da4aedde348da535138c677a0bb44c51502077b26fbc13f578",
+  "date": "2026-12-30",
   "copyright": "© 2026 Stanislav Ivanov. All rights reserved. inna-nail-app"
 }
